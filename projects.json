@@ -1,0 +1,32 @@
+[
+  {
+    "repository": "governance",
+    "title": "Open research governance",
+    "purpose": "Proposed community stewardship, contribution standards, review procedures and public decisions."
+  },
+  {
+    "repository": "research",
+    "title": "Recovering authority across ledgers",
+    "purpose": "Research on post-quantum authorization, Bitcoin PQSB, recovery limits and evidence across ledgers."
+  },
+  {
+    "repository": "quantum-vault",
+    "title": "Quantum Vault",
+    "purpose": "Experimental hybrid accounts, EVM verifiers and single-hop Solana recovery evidence."
+  },
+  {
+    "repository": "benchmarks",
+    "title": "Reproducible blockchain benchmarks",
+    "purpose": "Reproducible cost calculations, gas measurements, Bitcoin fee data and Solana transcript checks."
+  },
+  {
+    "repository": "recovery",
+    "title": "Independent seed recovery",
+    "purpose": "Unified Seed Recovery v1 specification and synthetic interoperability vectors."
+  },
+  {
+    "repository": "quantum-wallet-checker",
+    "title": "Quantum Wallet Checker",
+    "purpose": "Offline address interpretation, evidence classification and privacy-preserving report examples."
+  }
+]
